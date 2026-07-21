@@ -93,7 +93,7 @@ app.get("/health", async (req, res) => {
 });
 
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "public", "home.html"));
+  res.sendFile(path.join(__dirname, "public", "shop.html"));
 });
 
 app.get("/categories", (req, res) => {

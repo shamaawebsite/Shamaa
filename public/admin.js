@@ -843,7 +843,7 @@ $(document).ready(function () {
       });
 
       if (response.ok) {
-        window.location.href = "home.html"; // or "login.html" if you have a separate login page
+        window.location.href = "shop.html"; // or "login.html" if you have a separate login page
       } else {
         alert("Logout failed. Please try again.");
       }

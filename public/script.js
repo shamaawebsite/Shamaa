@@ -5,7 +5,7 @@ $(document).ready(function () {
   // Page detection and AJAX logic remains the same
   const isCategoriesPage = window.location.pathname.includes("categories.html");
   const isHomePage =
-    window.location.pathname.endsWith("home.html") ||
+    window.location.pathname.endsWith("shop.html") ||
     window.location.pathname === "/";
   const API_BASE = window.location.origin;
   $("#current-year").text(new Date().getFullYear());

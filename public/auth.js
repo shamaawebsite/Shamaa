@@ -56,7 +56,7 @@ async function handleAuthentication() {
 
           if (response.ok) {
             alert(result.message); // Display success message
-            window.location.href = "home.html";
+            window.location.href = "shop.html";
           }
         } catch (error) {
           console.error("Error during logout:", error);

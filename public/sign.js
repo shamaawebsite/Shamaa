@@ -38,7 +38,7 @@ $(document).ready(async function () {
       const data = await response.json();
 
       if (response.ok) {
-        window.location.href = "home.html";
+        window.location.href = "shop.html";
       } else {
         alert(data.error); // Example: "Phone is already registered"
       }
@@ -93,7 +93,7 @@ $(document).ready(async function () {
         method: "POST",
         credentials: "include",
       });
-      window.location.href = "home.html";
+      window.location.href = "shop.html";
     } catch (err) {
       alert("Logout failed.");
     }
