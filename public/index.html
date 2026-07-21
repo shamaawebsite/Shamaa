@@ -3,124 +3,415 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-en="Shamaa Candle" data-ar="شمعة">Shamaa Candle</title>
+    <title data-en="Shamaa - Premium Scented Candles" data-ar="شمعة - شموع معطرة فاخرة">Shamaa - Premium Scented Candles</title>
     <link rel="icon" href="logoTitle.png" type="image/png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="landing.css">
     <link rel="stylesheet" href="rtl.css" id="rtl-stylesheet" disabled>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <meta data-mgx-overview="title" name="title" content="Shamaa - Premium Scented Candles">
+    <meta data-mgx-overview="description" name="description" content="Discover premium handmade scented candles crafted with 100% natural soy wax.">
+    <meta data-mgx-overview="og:title" property="og:title" content="Shamaa - Premium Scented Candles">
+    <meta data-mgx-overview="og:description" property="og:description" content="Discover premium handmade scented candles crafted with 100% natural soy wax.">
+    <meta data-mgx-overview="og:image" property="og:image" content="logo.png">
+    <meta data-mgx-overview="twitter:title" name="twitter:title" content="Shamaa - Premium Scented Candles">
+    <meta data-mgx-overview="twitter:description" name="twitter:description" content="Discover premium handmade scented candles crafted with 100% natural soy wax.">
+    <meta data-mgx-overview="twitter:image" name="twitter:image" content="logo.png">
 </head>
 <body>
 
+    <!-- Language Switcher -->
     <div class="language-switcher">
         <button class="lang-toggle">ع</button>
     </div>
 
-
-    <div class="basket-icon" id="basket-icon">
-        <i class="fa-solid fa-cart-shopping"></i>
-    </div>
-
+    <!-- Login Button -->
     <div id="auth-container">
         <a href="Sign.html" class="sign-link" id="login-button" data-en="Log in" data-ar="تسجيل دخول">Log in</a>
     </div>
 
+    <!-- Basket Icon -->
+    <div class="basket-icon" id="basket-icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+
+    <!-- Header -->
     <header>
         <div class="container">
             <nav>
                 <p><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></p>
-                <p><a href="#products" data-en="Products" data-ar="المنتجات">Products</a></p>
+                <p><a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a></p>
                 <p><a href="#about" data-en="About" data-ar="عن الشركة">About</a></p>
+                <p><a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a></p>
             </nav>
         </div>
     </header>
 
-    <div class="center-image-container" id="home">
-        <img src="logo.png" alt="The logo" class="center-image">
-    </div>
-
-    <section class="hero">
-        <div class="container">
-            <h2 data-en="Welcome to Shamaa" data-ar="مرحباً بكم في شمعة">Welcome to Shamaa</h2>
-            <p data-en="Explore our exquisite collection of handmade and healthy candles" 
-               data-ar="اكتشف مجموعتنا الفاخرة من الشموع المصنوعة يدوياً والصحية">
-               Explore our exquisite collection of handmade and healthy candles
-            </p>
-        </div>
-    </section>
-
-    <section class="products" id="products">
-        <div class="container2" id="categories-container">
-            <!-- Categories will be dynamically inserted here -->
-            <div class="loading" data-en="Loading..." data-ar="جاري التحميل...">Loading...</div>
-        </div>
-    </section>
-
-    <section class="about" id="about">
-        <div class="container">
-            <h2 data-en="About Us" data-ar="عن الشركة">About Us</h2>
-            <p id="about-text" 
-                data-en="A business to manufacture healthy scented candles. 100% natural soy wax is used. Soy wax: It is an organic wax that does not produce toxic fumes during combustion. Soy wax is a slow-burning product, thus providing 30-50% longer lifetime for the candle compared to other candles."
-                data-ar="شركة لتصنيع الشموع المعطرة الصحية. يتم استخدام شمع الصويا الطبيعي 100%. شمع الصويا: هو شمع عضوي لا ينتج أبخرة سامة أثناء الاحتراق. شمع الصويا منتج بطيء الاحتراق، مما يوفر عمرًا أطول للشمعة بنسبة 30-50% مقارنة بالشموع الأخرى">
-                A business to manufacture healthy scented candles. 100% natural soy wax is used. Soy wax: It is an organic wax that does not produce toxic fumes during combustion. Soy wax is a slow-burning product, thus providing 30-50% longer lifetime for the candle compared to other candles.
-            </p>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2 data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h2>
-            
-            <div class="contact-item">
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:shamaa1candle@gmail.com">shamaa1candle@gmail.com</a>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-content fade-in-left">
+                <span class="hero-tagline" data-en="Premium Scented Candles" data-ar="شموع معطرة فاخرة">Premium Scented Candles</span>
+                <h1 class="hero-title" data-en="Illuminate Your Moments with Shamaa" data-ar="أضيئي لحظاتك مع شمعة">Illuminate Your Moments with Shamaa</h1>
+                <p class="hero-description" data-en="Handcrafted with 100% natural soy wax, our candles bring warmth, elegance, and serenity to every space." data-ar="مصنوعة يدوياً من شمع الصويا الطبيعي 100%، شموعنا تضفي الدفء والأناقة والسكينة على كل مكان.">Handcrafted with 100% natural soy wax, our candles bring warmth, elegance, and serenity to every space.</p>
+                <div class="hero-buttons">
+                    <a href="Sign.html" class="btn btn-primary" data-en="Login" data-ar="تسجيل دخول">Login</a>
+                    <a href="shop.html" class="btn btn-secondary" data-en="Shop Collection" data-ar="تسوق المجموعة">Shop Collection</a>
+                </div>
             </div>
+            <div class="hero-image-wrapper fade-in-right">
 
-            <div class="contact-item">
-                <i class="fas fa-phone"></i>
-                <a href="tel:+967733706488">+967 733 706 488</a>
-            </div>
+                <div class="hero-glow"></div>
+                <div class="hero-glow-2"></div>
 
-            <div class="contact-item">
-                <i class="fab fa-instagram"></i>
-                <a href="https://instagram.com/shamaa.ye" target="_blank">@shamaa.ye</a>
+                <div class="hero-carousel">
+
+                    <img class="carousel-item left">
+                    <img class="carousel-item center">
+                    <img class="carousel-item right">
+
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Copyright Section -->
-    <footer class="copyright">
-        <div class="container">
-            <p>&copy; <b id="current-year"></b> Shamaa All rights reserved</p>
+    <!-- Featured Collection -->
+    <section class="featured-section" id="featured">
+        <div class="section-container">
+            <div class="section-header fade-in-up">
+                <span class="section-label" data-en="Our Bestsellers" data-ar="الأكثر مبيعاً">Our Bestsellers</span>
+                <h2 class="section-title" data-en="Featured Collection" data-ar="المجموعة المميزة">Featured Collection</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card fade-in-up">
+                    <div class="product-card-image">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6k6acairq/product-candle-white.png" alt="Serenity Candle">
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-en="Serenity" data-ar="السكينة">Serenity</h3>
+                        <p data-en="A calming blend of lavender and vanilla" data-ar="مزيج مهدئ من اللافندر والفانيليا">A calming blend of lavender and vanilla</p>
+                        <span class="product-price">850 YR</span>
+                    </div>
+                </div>
+                <div class="product-card fade-in-up">
+                    <div class="product-card-image">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6lkycaisq/product-candle-amber.png" alt="Golden Hour Candle">
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-en="Golden Hour" data-ar="الساعة الذهبية">Golden Hour</h3>
+                        <p data-en="Warm amber and sandalwood notes" data-ar="نغمات العنبر الدافئ وخشب الصندل">Warm amber and sandalwood notes</p>
+                        <span class="product-price">950 YR</span>
+                    </div>
+                </div>
+                <div class="product-card fade-in-up">
+                    <div class="product-card-image">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6lzqcaisa/product-candle-rose.png" alt="Rose Petal Candle">
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-en="Rose Petal" data-ar="بتلة الورد">Rose Petal</h3>
+                        <p data-en="Delicate rose with a hint of musk" data-ar="ورد رقيق مع لمسة من المسك">Delicate rose with a hint of musk</p>
+                        <span class="product-price">900 YR</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta fade-in-up">
+                <a href="shop.html" class="btn btn-primary" data-en="Explore Collection" data-ar="استكشف المجموعة">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-section">
+        <div class="section-container">
+            <div class="section-header fade-in-up">
+                <span class="section-label" data-en="Why Us" data-ar="لماذا نحن">Why Us</span>
+                <h2 class="section-title" data-en="Why Choose Shamaa" data-ar="لماذا تختار شمعة">Why Choose Shamaa</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 data-en="100% Natural Soy Wax" data-ar="شمع صويا طبيعي 100%">100% Natural Soy Wax</h3>
+                    <p data-en="Pure organic soy wax that burns clean without toxic fumes, safe for you and your family." data-ar="شمع صويا عضوي نقي يحترق بشكل نظيف بدون أبخرة سامة، آمن لك ولعائلتك.">Pure organic soy wax that burns clean without toxic fumes, safe for you and your family.</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <h3 data-en="Handmade with Care" data-ar="مصنوعة يدوياً بعناية">Handmade with Care</h3>
+                    <p data-en="Each candle is carefully crafted by hand, ensuring the highest quality and attention to detail." data-ar="كل شمعة مصنوعة بعناية يدوياً، مما يضمن أعلى جودة واهتمام بالتفاصيل.">Each candle is carefully crafted by hand, ensuring the highest quality and attention to detail.</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 data-en="Long Burning Time" data-ar="وقت احتراق طويل">Long Burning Time</h3>
+                    <p data-en="Soy wax burns 30-50% longer than traditional candles, giving you more hours of enjoyment." data-ar="شمع الصويا يحترق 30-50% أطول من الشموع التقليدية، مما يمنحك ساعات أكثر من المتعة.">Soy wax burns 30-50% longer than traditional candles, giving you more hours of enjoyment.</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 data-en="Beautiful Gifts" data-ar="هدايا جميلة">Beautiful Gifts</h3>
+                    <p data-en="Elegantly packaged and perfect for any occasion, our candles make unforgettable gifts." data-ar="مغلفة بأناقة ومثالية لأي مناسبة، شموعنا تصنع هدايا لا تُنسى.">Elegantly packaged and perfect for any occasion, our candles make unforgettable gifts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="story-section" id="about">
+        <div class="section-container">
+            <div class="story-grid">
+                <div class="story-image fade-in-left">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6mgicairq/our-story-workshop.png" alt="Our Workshop">
+                </div>
+                <div class="story-content fade-in-right">
+                    <span class="section-label" data-en="Our Journey" data-ar="رحلتنا">Our Journey</span>
+                    <h2 class="section-title" data-en="Our Story" data-ar="قصتنا">Our Story</h2>
+                    <p data-en="Shamaa was born from a passion for creating beautiful, healthy scented candles. We believe that every moment deserves to be illuminated with warmth and elegance." data-ar="وُلدت شمعة من شغف بصناعة شموع معطرة جميلة وصحية. نؤمن بأن كل لحظة تستحق أن تُضاء بالدفء والأناقة.">Shamaa was born from a passion for creating beautiful, healthy scented candles. We believe that every moment deserves to be illuminated with warmth and elegance.</p>
+                    <p data-en="Using only the finest 100% natural soy wax and premium fragrance oils, we handcraft each candle with love and dedication. Our commitment to quality means you can enjoy a clean, long-lasting burn that fills your space with captivating aromas." data-ar="باستخدام أجود أنواع شمع الصويا الطبيعي 100% وزيوت العطور الفاخرة، نصنع كل شمعة يدوياً بحب وتفانٍ. التزامنا بالجودة يعني أنه يمكنك الاستمتاع باحتراق نظيف وطويل الأمد يملأ مساحتك بروائح آسرة.">Using only the finest 100% natural soy wax and premium fragrance oils, we handcraft each candle with love and dedication. Our commitment to quality means you can enjoy a clean, long-lasting burn that fills your space with captivating aromas.</p>
+                    <a href="shop.html" class="btn btn-primary" data-en="Discover More" data-ar="اكتشف المزيد">Discover More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <div class="section-header fade-in-up">
+                <span class="section-label" data-en="Testimonials" data-ar="آراء العملاء">Testimonials</span>
+                <h2 class="section-title" data-en="What Our Customers Say" data-ar="ماذا يقول عملاؤنا">What Our Customers Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-en="The most beautiful candles I've ever owned. The scent fills the entire room and lasts for hours. Absolutely love them!" data-ar="أجمل شموع امتلكتها على الإطلاق. العطر يملأ الغرفة بأكملها ويدوم لساعات. أحبها تماماً!">The most beautiful candles I've ever owned. The scent fills the entire room and lasts for hours. Absolutely love them!</p>
+                    <div class="testimonial-author">
+                        <span class="author-name" data-en="Sarah M." data-ar="سارة م.">Sarah M.</span>
+                        <span class="author-title" data-en="Loyal Customer" data-ar="عميلة وفية">Loyal Customer</span>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-en="I gifted these to my mother and she was thrilled. The packaging is so elegant and the quality is outstanding. Will definitely order again." data-ar="أهديتها لأمي وكانت سعيدة جداً. التغليف أنيق جداً والجودة ممتازة. سأطلب مرة أخرى بالتأكيد.">I gifted these to my mother and she was thrilled. The packaging is so elegant and the quality is outstanding. Will definitely order again.</p>
+                    <div class="testimonial-author">
+                        <span class="author-name" data-en="Ahmed K." data-ar="أحمد ك.">Ahmed K.</span>
+                        <span class="author-title" data-en="Happy Customer" data-ar="عميل سعيد">Happy Customer</span>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-en="Finally, candles that are both beautiful and healthy. Knowing they're made with natural soy wax gives me peace of mind. The scents are divine!" data-ar="أخيراً، شموع جميلة وصحية في نفس الوقت. معرفة أنها مصنوعة من شمع الصويا الطبيعي يمنحني راحة البال. الروائح إلهية!">Finally, candles that are both beautiful and healthy. Knowing they're made with natural soy wax gives me peace of mind. The scents are divine!</p>
+                    <div class="testimonial-author">
+                        <span class="author-name" data-en="Fatima A." data-ar="فاطمة أ.">Fatima A.</span>
+                        <span class="author-title" data-en="Verified Buyer" data-ar="مشترية موثقة">Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Gallery -->
+    <section class="instagram-section">
+        <div class="section-container">
+            <div class="section-header fade-in-up">
+                <span class="section-label" data-en="Follow Us" data-ar="تابعنا">Follow Us</span>
+                <h2 class="section-title" data-en="@shamaa.ye" data-ar="@shamaa.ye">@shamaa.ye</h2>
+            </div>
+            <div class="instagram-grid fade-in-up">
+                <div class="instagram-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6mtacaiqq/instagram-candle-flatlay-1.png" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6naaaaira/instagram-candle-spa-2.png" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6noqcaisa/instagram-candle-flame-3.png" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6n3qcaita/instagram-candle-gift-4.png" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6okacairq/instagram-candle-cozy-5.png" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-item">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1129195/2026-07-03/rym6owycaiqq/instagram-candle-dinner-6.png" alt="Instagram">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="section-container">
+            <div class="cta-content fade-in-up">
+                <h2 data-en="Ready to Discover Your Next Favorite Candle?" data-ar="مستعد لاكتشاف شمعتك المفضلة القادمة؟">Ready to Discover Your Next Favorite Candle?</h2>
+                <p data-en="Browse our collection of handcrafted, natural soy wax candles and find the perfect scent for every moment." data-ar="تصفح مجموعتنا من الشموع المصنوعة يدوياً من شمع الصويا الطبيعي واعثر على العطر المثالي لكل لحظة.">Browse our collection of handcrafted, natural soy wax candles and find the perfect scent for every moment.</p>
+                <a href="shop.html" class="btn btn-primary btn-large" data-en="Shop Now" data-ar="تسوق الآن">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="logo.png" alt="Shamaa Logo" class="footer-logo">
+                <p data-en="Premium handmade scented candles crafted with 100% natural soy wax." data-ar="شموع معطرة فاخرة مصنوعة يدوياً من شمع الصويا الطبيعي 100%.">Premium handmade scented candles crafted with 100% natural soy wax.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                <a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a>
+                <a href="#about" data-en="About Us" data-ar="عن الشركة">About Us</a>
+                <a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h4 data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h4>
+                <div class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="/cdn-cgi/l/email-protection#9ceff4fdf1fdfdadfffdf2f8f0f9dcfbf1fdf5f0b2fff3f1"><span class="__cf_email__" data-cfemail="9deef5fcf0fcfcacfefcf3f9f1f8ddfaf0fcf4f1b3fef2f0">[email&#160;protected]</span></a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+967733706488">+967 733 706 488</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fab fa-instagram"></i>
+                    <a href="https://instagram.com/shamaa.ye" target="_blank">@shamaa.ye</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> <span data-en="Shamaa. All rights reserved." data-ar="شمعة. جميع الحقوق محفوظة.">Shamaa. All rights reserved.</span></p>
         </div>
     </footer>
 
-    <div class="popup-overlay" id="basket-summary-popup">
-        <div class="popup-content">
-            <span class="close-btn" id="close-summary-popup">&times;</span>
-            <h2 data-en="Your Basket" data-ar="سلة التسوق">Your Basket</h2>
-            
-            <div id="basket-loading" style="display: none;" data-en="Loading..." data-ar="جاري التحميل...">Loading...</div>
-            <!-- Basket items here -->
-            <div id="basket-items"></div>
-
-            <!-- Keep total separate so it's not cleared -->
-            <div id="total-container">
-            <p data-en="Total Price:" data-ar="السعر الإجمالي:">
-                Total Price: <p id="total-price"></p>
-            </p>
-            </div>
-
-
-            
-            <button id="confirm" data-en="Confirm Order" data-ar="تأكيد الطلب">Confirm Order</button>
-        </div>
-    </div>
-
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="language.js"></script>
-    <script src="auth.js"></script>
-    <script src="script.js"></script>
+    <script>
+        // Set current year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+const imageList = [
+    "Bouquets/Bouquet.jpg",
+    "Decorative/Decorative.jpg",
+    "Diffusers/Diffuser.jpg",
+    "Favors/Favors.jpg",
+    "Jars/Jar4.jpg",
+    "Tags/Tag3.jpg",
+];
+
+// Preload
+imageList.forEach(src => {
+    const img = new Image();
+    img.src = src;
+});
+
+let current = 0;
+
+// Initial images
+document.querySelector(".carousel-item.left").src = imageList[0];
+document.querySelector(".carousel-item.center").src = imageList[1];
+document.querySelector(".carousel-item.right").src = imageList[2];
+
+function rotateCarousel() {
+
+    // Always get the CURRENT elements
+    const left = document.querySelector(".carousel-item.left");
+    const center = document.querySelector(".carousel-item.center");
+    const right = document.querySelector(".carousel-item.right");
+
+    // Rotate classes
+    left.className = "carousel-item center";
+    center.className = "carousel-item right";
+    right.className = "carousel-item left";
+
+    setTimeout(() => {
+
+        // Get them again AFTER classes changed
+        const newLeft = document.querySelector(".carousel-item.left");
+        const newCenter = document.querySelector(".carousel-item.center");
+        const newRight = document.querySelector(".carousel-item.right");
+
+        current = (current + 1) % imageList.length;
+
+        // Only replace the image that wrapped around
+        newLeft.src = imageList[(current + 2) % imageList.length];
+
+    }, 50);
+}
+
+setInterval(rotateCarousel, 3800);
+    </script>
 </body>
 </html>

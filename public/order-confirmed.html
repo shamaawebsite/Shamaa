@@ -43,7 +43,7 @@
     <p id="order-info"></p>
 
     <a id="whatsapp-link" class="btn" target="_blank">Send via WhatsApp</a>
-    <a href="index.html" class="btn">Back to Home Page</a>
+    <a href="home.html" class="btn">Back to Home Page</a>
   </div>
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -76,7 +76,7 @@
     $("h1").text(t.title);
     $("#order-info").text(t.info);
     $("#whatsapp-link").text(t.whatsapp).attr("href", `https://wa.me/+967733706488?text=${encodeURIComponent(t.message)}`);
-    $('a[href="index.html"]').text(t.back);
+    $('a[href="home.html"]').text(t.back);
 
     if (lang === "ar") {
       $("body").css("direction", "rtl").css("font-family", "'Tajawal', sans-serif");
