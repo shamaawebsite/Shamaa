@@ -29,9 +29,10 @@
     <header>
         <div class="container">
             <nav>
-                <p><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></p>
-                <p><a href="#products" data-en="Products" data-ar="المنتجات">Products</a></p>
-                <p><a href="#about" data-en="About" data-ar="عن الشركة">About</a></p>
+                <p><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></p>
+                <p><a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a></p>
+                <p><a href="index.html#about" data-en="About" data-ar="عن الشركة">About</a></p>
+                <p><a href="index.html#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a></p>
             </nav>
         </div>
     </header>
@@ -50,51 +51,12 @@
         </div>
     </section>
 
-    <section class="products" id="products">
-        <div class="container2" id="categories-container">
-            <!-- Categories will be dynamically inserted here -->
-            <div class="loading" data-en="Loading..." data-ar="جاري التحميل...">Loading...</div>
-        </div>
-    </section>
-
-    <section class="about" id="about">
-        <div class="container">
-            <h2 data-en="About Us" data-ar="عن الشركة">About Us</h2>
-            <p id="about-text" 
-                data-en="A business to manufacture healthy scented candles. 100% natural soy wax is used. Soy wax: It is an organic wax that does not produce toxic fumes during combustion. Soy wax is a slow-burning product, thus providing 30-50% longer lifetime for the candle compared to other candles."
-                data-ar="شركة لتصنيع الشموع المعطرة الصحية. يتم استخدام شمع الصويا الطبيعي 100%. شمع الصويا: هو شمع عضوي لا ينتج أبخرة سامة أثناء الاحتراق. شمع الصويا منتج بطيء الاحتراق، مما يوفر عمرًا أطول للشمعة بنسبة 30-50% مقارنة بالشموع الأخرى">
-                A business to manufacture healthy scented candles. 100% natural soy wax is used. Soy wax: It is an organic wax that does not produce toxic fumes during combustion. Soy wax is a slow-burning product, thus providing 30-50% longer lifetime for the candle compared to other candles.
-            </p>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2 data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h2>
-            
-            <div class="contact-item">
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:shamaa1candle@gmail.com">shamaa1candle@gmail.com</a>
-            </div>
-
-            <div class="contact-item">
-                <i class="fas fa-phone"></i>
-                <a href="tel:+967733706488">+967 733 706 488</a>
-            </div>
-
-            <div class="contact-item">
-                <i class="fab fa-instagram"></i>
-                <a href="https://instagram.com/shamaa.ye" target="_blank">@shamaa.ye</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Copyright Section -->
-    <footer class="copyright">
-        <div class="container">
-            <p>&copy; <b id="current-year"></b> Shamaa All rights reserved</p>
-        </div>
-    </footer>
+    <div class="loading">
+        <div class="loading-spinner"></div>
+        <p data-en="Loading our collection..." data-ar="جاري تحميل مجموعتنا...">
+            Loading our collection...
+        </p>
+    </div>
 
     <div class="popup-overlay" id="basket-summary-popup">
         <div class="popup-content">

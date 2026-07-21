@@ -1200,6 +1200,63 @@ nav a:hover {
     left: auto;
 }
 
+/* ===========================
+   FOOTER RTL
+   =========================== */
+
+[dir="rtl"] .footer {
+    direction: rtl;
+}
+
+[dir="rtl"] .footer-container {
+    direction: rtl;
+}
+
+[dir="rtl"] .footer-brand,
+[dir="rtl"] .footer-links,
+[dir="rtl"] .footer-contact {
+    text-align: right;
+}
+
+[dir="rtl"] .footer-brand p {
+    margin-right: 0;
+    margin-left: auto;
+}
+
+[dir="rtl"] .footer-links a {
+    text-align: right;
+}
+
+[dir="rtl"] .footer-contact-item {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    text-align: right;
+}
+
+[dir="rtl"] .footer-contact-item i {
+    margin-left: 10px;
+    margin-right: 0;
+}
+
+[dir="rtl"] .footer-links a:hover {
+    padding-right: 5px;
+    padding-left: 0;
+}
+
+[dir="rtl"] .footer-contact-item {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+[dir="rtl"] .phone-number {
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: left;
+}
+
 @media (max-width: 768px) {
 
     [dir="rtl"] .hero-tagline {
