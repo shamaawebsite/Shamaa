@@ -33,8 +33,11 @@ app.use(
         "http://localhost:3006",
         "https://shamaa-shop-api.onrender.com",
         "https://shamaa-shop.onrender.com",
-        "https://shamaa.shop",
-        "https://www.shamaa.shop",
+
+        "https://shamaa-fs7m.onrender.com",
+
+        "https://shamaa.store",
+        "https://www.shamaa.store",
       ];
       if (!origin || allowedOrigins.includes(origin)) {
         callback(null, true);
