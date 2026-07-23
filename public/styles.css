@@ -8,14 +8,36 @@ body {
 }
 
 .top-actions{
-    position: fixed;
-    top: 12px;
-    right: 35px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    z-index: 1000;
-    direction: ltr; 
+    position:fixed;
+    top:15px;
+    right:90px;
+    width:50px;
+    height:50px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    z-index:2000;
+    direction:ltr;
+}
+
+.basket-icon{
+    width:50px;
+    height:50px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:34px;
+    color:#000;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.basket-icon:hover{
+    transform:scale(1.1);
 }
 
 .menu-toggle{
@@ -24,21 +46,6 @@ body {
     color:#fff;
     cursor:pointer;
     z-index:1002;
-}
-
-.basket-icon {
-    position: static;
-    top: 12px;
-    right: 20px;
-    font-size: 40px;
-    cursor: pointer;
-    z-index: 1000;
-    color: #000000;
-    transition: all 0.3s ease;
-}
-
-.basket-icon:hover {
-    transform: scale(1.1);
 }
 
 
@@ -822,12 +829,16 @@ input[type=number]::-webkit-outer-spin-button {
     }
 
     .top-actions{
-        top:16px;
-        right:100px;   /* leaves room for hamburger */
-        gap:10px;
+        top:15px;
+        right:90px;
+
+        width:50px;
+        height:50px;
     }
 
     .basket-icon{
+        width:50px;
+        height:50px;
         font-size:34px;
     }
 
