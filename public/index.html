@@ -26,9 +26,15 @@
         <button class="lang-toggle">ع</button>
     </div>
 
-    <!-- Basket Icon -->
-    <div class="basket-icon" id="basket-icon">
-        <i class="fa-solid fa-cart-shopping"></i>
+
+    <div id="auth-container">
+        <a href="Sign.html"
+        class="sign-link"
+        id="login-button"
+        data-en="Log in"
+        data-ar="تسجيل دخول">
+            Log in
+        </a>
     </div>
 
     <!-- Header -->
@@ -332,6 +338,7 @@
 
     <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="language.js"></script>
+    <script src="auth.js"></script>
     <script>
         // Set current year
         document.getElementById('current-year').textContent = new Date().getFullYear();

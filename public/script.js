@@ -153,25 +153,20 @@ $(document).ready(function () {
     $(".popup-overlay").fadeOut(200);
   });
 
-  // Handle clicking the new basket icon
-  $("#basket-icon").on("click", function () {
-    // First check authentication
-    $.ajax({
-      url: `${API_BASE}/profile`,
-      method: "GET",
-      credentials: "include",
-      success: function () {
-        loadBasketItems();
-        $("#basket-summary-popup").fadeIn(200);
-      },
-      error: function (xhr) {
-        if (xhr.status === 401) {
-          alert("Please log in to view your basket.");
-          window.location.href = "Sign.html";
-        }
-      },
-    });
-  });
+$("#basket-icon").on("click", async function () {
+
+    const user = await handleAuthentication();
+
+    if (!user) {
+        alert("Please log in to view your basket.");
+        window.location.href = "Sign.html";
+        return;
+    }
+
+    loadBasketItems();
+    $("#basket-summary-popup").fadeIn(200);
+
+});
 
   // Close button in the popup
   $("#close-summary-popup").on("click", function () {
