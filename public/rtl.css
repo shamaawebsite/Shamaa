@@ -41,7 +41,6 @@ input, textarea, select {
     display: flex;
     flex-direction: row-reverse; /* Aligns basket items from right to left */
     justify-content: space-between;
-    margin-bottom: 15px;
 }
 
 .basket-item .item-name,

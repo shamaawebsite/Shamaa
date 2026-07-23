@@ -822,7 +822,7 @@ input[type=number]::-webkit-outer-spin-button {
     }
 
     .top-actions{
-        top:12px;
+        top:16px;
         right:100px;   /* leaves room for hamburger */
         gap:10px;
     }
