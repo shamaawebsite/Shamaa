@@ -191,8 +191,9 @@ img {
 }
 
 .profile{
-    width:50px;
-    height:50px;
+    width:42px;
+    height:42px;
+    padding:0;
 
     display:flex;
     align-items:center;
@@ -201,6 +202,7 @@ img {
     background:#000;
     border-radius:50%;
 
+    box-sizing:border-box;
     cursor:pointer;
 }
 
@@ -211,13 +213,16 @@ img {
 
 .profile-dropdown{
     position:relative;
-    display:inline-block;
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
 
 #profile-icon{
-    font-size:28px;
+    font-size:18px;
     color:#fff;
     cursor:pointer;
+    line-height:1;
 }
 
 #dropdown-menu{
@@ -1213,10 +1218,9 @@ nav a:hover {
 }
 
 #auth-container{
-    display:block;
     position:fixed;
-    top:25px;
-    right:82px;
+    top:16px;
+    right:86px;
     z-index:2000;
 }
 
@@ -1240,10 +1244,6 @@ nav a:hover {
     right:82px;
     font-size:34px;
     z-index:2000;
-}
-
-.profile{
-    padding:8px 12px;
 }
 
 header{
