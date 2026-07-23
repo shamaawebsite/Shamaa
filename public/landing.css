@@ -178,7 +178,7 @@ img {
 .basket-icon {
     position: fixed;
     top: 12px;
-    right: 30px;
+    right: 20px;
     font-size: 40px;
     cursor: pointer;
     z-index: 1000;
@@ -1156,7 +1156,7 @@ nav a:hover {
 
 .basket-icon{
     position:fixed;
-    top:18px;
+    top:13px;
     right:82px;
     font-size:34px;
     z-index:2000;
@@ -1416,6 +1416,7 @@ header nav a{
 }
 
 .basket-icon{
+    top:15px;   
     right:75px;
     font-size:30px;
 }
@@ -1472,7 +1473,7 @@ header nav a{
 }
 
 [dir="rtl"] .basket-icon{
-    right:64px;
+    right:20px;
     left:auto;
 }
 
@@ -1559,7 +1560,6 @@ header nav a{
     }
 
     [dir="rtl"] .basket-icon{
-        right:64px;
-        left:auto;
+        right:75px;
     }
 }

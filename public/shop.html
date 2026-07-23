@@ -18,16 +18,25 @@
     </div>
 
 
-    <div class="basket-icon" id="basket-icon">
-        <i class="fa-solid fa-cart-shopping"></i>
-    </div>
+    <div class="top-actions">
 
-    <div id="auth-container">
-        <a href="Sign.html" class="sign-link" id="login-button" data-en="Log in" data-ar="تسجيل دخول">Log in</a>
+        <div id="auth-container">
+            <a href="Sign.html" class="sign-link" id="login-button"
+            data-en="Log in" data-ar="تسجيل دخول">
+                Log in
+            </a>
+        </div>
+
+        <div class="basket-icon" id="basket-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
     </div>
 
     <header>
         <div class="container">
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
             <nav>
                 <p><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></p>
                 <p><a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a></p>
@@ -38,7 +47,7 @@
     </header>
 
     <div class="center-image-container" id="home">
-        <img src="logo.png" alt="The logo" class="center-image">
+        <a href="index.html"><img src="logo.png" alt="The logo" class="center-image"></a>
     </div>
 
     <section class="hero">
@@ -85,6 +94,15 @@
             <button id="confirm" data-en="Confirm Order" data-ar="تأكيد الطلب">Confirm Order</button>
         </div>
     </div>
+
+    <script>
+        const menu = document.querySelector(".menu-toggle");
+        const nav = document.querySelector("header nav");
+
+        menu.addEventListener("click", () => {
+            nav.classList.toggle("active");
+        });
+    </script>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="language.js"></script>
