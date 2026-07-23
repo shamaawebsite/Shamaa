@@ -39,6 +39,9 @@
     <!-- Header -->
     <header>
         <div class="container">
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
             <nav>
                 <p><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></p>
                 <p><a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a></p>
@@ -361,56 +364,63 @@
             });
         });
 
-const imageList = [
-    "Bouquets/Bouquet.jpg",
-    "Decorative/Decorative.jpg",
-    "Diffusers/Diffuser.jpg",
-    "Favors/Favors.jpg",
-    "Jars/Jar4.jpg",
-    "Tags/Tag3.jpg",
-];
+        const imageList = [
+            "Bouquets/Bouquet.jpg",
+            "Decorative/Decorative.jpg",
+            "Diffusers/Diffuser.jpg",
+            "Favors/Favors.jpg",
+            "Jars/Jar4.jpg",
+            "Tags/Tag3.jpg",
+        ];
 
-// Preload
-imageList.forEach(src => {
-    const img = new Image();
-    img.src = src;
-});
+        // Preload
+        imageList.forEach(src => {
+            const img = new Image();
+            img.src = src;
+        });
 
-let current = 0;
+        let current = 0;
 
-// Initial images
-document.querySelector(".carousel-item.left").src = imageList[0];
-document.querySelector(".carousel-item.center").src = imageList[1];
-document.querySelector(".carousel-item.right").src = imageList[2];
+        // Initial images
+        document.querySelector(".carousel-item.left").src = imageList[0];
+        document.querySelector(".carousel-item.center").src = imageList[1];
+        document.querySelector(".carousel-item.right").src = imageList[2];
 
-function rotateCarousel() {
+        function rotateCarousel() {
 
-    // Always get the CURRENT elements
-    const left = document.querySelector(".carousel-item.left");
-    const center = document.querySelector(".carousel-item.center");
-    const right = document.querySelector(".carousel-item.right");
+            // Always get the CURRENT elements
+            const left = document.querySelector(".carousel-item.left");
+            const center = document.querySelector(".carousel-item.center");
+            const right = document.querySelector(".carousel-item.right");
 
-    // Rotate classes
-    left.className = "carousel-item center";
-    center.className = "carousel-item right";
-    right.className = "carousel-item left";
+            // Rotate classes
+            left.className = "carousel-item center";
+            center.className = "carousel-item right";
+            right.className = "carousel-item left";
 
-    setTimeout(() => {
+            setTimeout(() => {
 
-        // Get them again AFTER classes changed
-        const newLeft = document.querySelector(".carousel-item.left");
-        const newCenter = document.querySelector(".carousel-item.center");
-        const newRight = document.querySelector(".carousel-item.right");
+                // Get them again AFTER classes changed
+                const newLeft = document.querySelector(".carousel-item.left");
+                const newCenter = document.querySelector(".carousel-item.center");
+                const newRight = document.querySelector(".carousel-item.right");
 
-        current = (current + 1) % imageList.length;
+                current = (current + 1) % imageList.length;
 
-        // Only replace the image that wrapped around
-        newLeft.src = imageList[(current + 2) % imageList.length];
+                // Only replace the image that wrapped around
+                newLeft.src = imageList[(current + 2) % imageList.length];
 
-    }, 20);
-}
+            }, 20);
+        }
 
-setInterval(rotateCarousel, 3800);
+        setInterval(rotateCarousel, 3800);
+
+        const menu = document.querySelector(".menu-toggle");
+        const nav = document.querySelector("header nav");
+
+        menu.addEventListener("click", () => {
+            nav.classList.toggle("active");
+        });
     </script>
 </body>
 </html>
