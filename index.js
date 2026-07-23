@@ -31,13 +31,11 @@ app.use(
     origin: function (origin, callback) {
       const allowedOrigins = [
         "http://localhost:3006",
-        "https://shamaa-shop-api.onrender.com",
-        "https://shamaa-shop.onrender.com",
 
         "https://shamaa-fs7m.onrender.com",
 
-        "https://shamaa.store",
-        "https://www.shamaa.store",
+        "https://shamaa.shop",
+        "https://www.shamaa.shop",
       ];
       if (!origin || allowedOrigins.includes(origin)) {
         callback(null, true);
