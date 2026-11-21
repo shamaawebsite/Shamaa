@@ -1,114 +1,115 @@
-$(document).ready(async function () {
-  const API_BASE = window.location.origin;
 
-  // Check if user is already logged in
-  try {
-    const response = await fetch(`${API_BASE}/me`, { credentials: "include" });
-    const data = await response.json();
+document.addEventListener('DOMContentLoaded', async () => {
+    const API_BASE = window.location.origin;
 
-    if (response.ok) {
-      $("#auth-container").hide();
-      $("#login-button").hide();
-      $("#profile-section").show();
-    }
-  } catch (error) {
-    console.error("User check failed:", error);
-  }
-
-  // Handle Sign Up Form Submission
-  $("#signup-form").submit(async function (e) {
-    e.preventDefault();
-
-    const name = $("#name").val();
-    const phone = $("#number").val();
-    const address = $("#address").val();
-    const password = $("#password").val();
-
-    const $signupBtn = $('#signup-form button[type="submit"]');
-    $signupBtn.prop("disabled", true); // Prevent double submit
-
+    // Check existing login session
     try {
-      const response = await fetch(`${API_BASE}/signup`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, phone, address, password }),
-        credentials: "include",
-      });
+        const response = await fetch(`${API_BASE}/profile`, {
+            credentials: 'include'
+        });
 
-      const data = await response.json();
+        if (response.ok) {
+            const user = await response.json();
+            const profile = document.getElementById('profile-section');
+            const loginButton = document.getElementById('login-button');
 
-      if (response.ok) {
-        window.location.href = "shop.html";
-      } else {
-        alert(data.error); // Example: "Phone is already registered"
-      }
+            if (profile) profile.style.display = 'block';
+            if (loginButton) loginButton.style.display = 'none';
+        }
     } catch (error) {
-      console.error("Signup Error:", error);
-      alert("An error occurred. Please try again.");
-    } finally {
-      $signupBtn.prop("disabled", false);
+        console.error('Profile check failed:', error);
     }
-  });
 
-  // Handle Login Form Submission
-  $("#login-form").submit(async function (e) {
-    e.preventDefault();
+    // LOGIN
+    const loginForm = document.getElementById('login-form');
 
-    const phone = $("#login-phone").val();
-    const password = $("#login-password").val();
+    loginForm?.addEventListener('submit', async (e) => {
+        e.preventDefault();
 
-    const $loginBtn = $('#login-form button[type="submit"]');
-    $loginBtn.prop("disabled", true);
+        const phone = document.getElementById('login-phone').value;
+        const password = document.getElementById('login-password').value;
+        const button = loginForm.querySelector('button[type="submit"]');
 
-    try {
-      const response = await fetch(`${API_BASE}/login`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ phone, password }),
-        credentials: "include",
-      });
+        button.disabled = true;
 
-      const data = await response.json();
+        try {
+            const response = await fetch(`${API_BASE}/login`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                credentials: 'include',
+                body: JSON.stringify({ phone, password })
+            });
 
-      if (response.ok) {
-        $("#auth-container").hide();
-        $("#login-button").hide();
-        $("#profile-section").show();
-        window.location.href = data.redirect;
-      } else {
-        alert(data.error);
-      }
-    } catch (err) {
-      console.error("Login Error:", err);
-      alert("An error occurred. Please try again.");
-    } finally {
-      $loginBtn.prop("disabled", false);
-    }
-  });
+            const data = await response.json();
 
-  // Handle logout button click
-  $("#logout-btn").click(async function () {
-    try {
-      await fetch(`${API_BASE}/logout`, {
-        method: "POST",
-        credentials: "include",
-      });
-      window.location.href = "shop.html";
-    } catch (err) {
-      alert("Logout failed.");
-    }
-  });
+            if (!response.ok) {
+                alert(data.error || 'Login failed');
+                return;
+            }
 
-  // Toggle between Login and Sign Up forms
-  $("#toggle-to-signup").click(function (event) {
-    event.preventDefault();
-    $("#login-form").hide();
-    $("#signup-form").show();
-  });
+            window.location.replace(data.redirect || '/');
 
-  $("#toggle-to-login").click(function (event) {
-    event.preventDefault();
-    $("#signup-form").hide();
-    $("#login-form").show();
-  });
+        } catch (error) {
+            console.error('Login error:', error);
+            alert('Unable to connect. Please try again.');
+        } finally {
+            button.disabled = false;
+        }
+    });
+
+    // SIGNUP
+    const signupForm = document.getElementById('signup-form');
+
+    signupForm?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const button = signupForm.querySelector('button[type="submit"]');
+        button.disabled = true;
+
+        try {
+            const response = await fetch(`${API_BASE}/signup`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                credentials: 'include',
+                body: JSON.stringify({
+                    name: document.getElementById('name').value,
+                    phone: document.getElementById('number').value,
+                    password: document.getElementById('password').value,
+                    address: document.getElementById('address').value
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                alert(data.error || 'Signup failed');
+                return;
+            }
+
+            window.location.replace(data.redirect || '/');
+
+        } catch (error) {
+            console.error('Signup error:', error);
+            alert('Unable to connect. Please try again.');
+        } finally {
+            button.disabled = false;
+        }
+    });
+
+    // SWITCH FORMS
+    document.getElementById('toggle-to-signup')?.addEventListener('click', e => {
+        e.preventDefault();
+        loginForm.style.display = 'none';
+        signupForm.style.display = 'block';
+    });
+
+    document.getElementById('toggle-to-login')?.addEventListener('click', e => {
+        e.preventDefault();
+        signupForm.style.display = 'none';
+        loginForm.style.display = 'block';
+    });
 });

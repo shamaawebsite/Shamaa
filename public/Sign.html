@@ -19,7 +19,7 @@
     <div class="wrapper">
         <div id="formContent">
             <!-- Login Form -->
-            <form id="login-form" action="shop.html" method="post">
+            <form id="login-form" action="/login" method="post">
                 <h2 data-en="Log In" data-ar="تسجيل الدخول">Log In</h2>
                 <fieldset>
                     <label for="login-email" data-en="Phone:" data-ar="رقم هاتفك">Phone:</label>
@@ -41,7 +41,7 @@
             </form>
 
             <!-- Sign Up Form -->
-            <form id="signup-form" class="signup-form" action="shop.html" method="post" style="display: none;">
+            <form id="signup-form" class="signup-form" action="/signup" method="post" style="display: none;">
                 <h2 data-en="Sign Up" data-ar="تسجيل جديد">Sign Up</h2>
                 <fieldset>
                     <label for="name" data-en="Name:" data-ar="الاسم:">Name:</label>
@@ -51,7 +51,7 @@
 
                     <label for="number" data-en="Phone Number:" data-ar="رقم الهاتف:">Phone Number:</label>
                     <input type="tel" id="number" name="user_number" required
-                           pattern="+[0-9]{9,15}$"
+                           ppattern="^\+?[0-9]{9,15}$"
                            data-ph-en="Enter your phone number"
                            data-ph-ar="أدخل رقم هاتفك">
 
@@ -75,6 +75,6 @@
     </div>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="language.js"></script>
-    <script src="sign.js"></script>
+    <script src="sign.js?v=2"></script>
 </body>
 </html>
